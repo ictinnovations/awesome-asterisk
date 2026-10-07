@@ -50,8 +50,7 @@ Running Asterisk in a container is the fastest way to get a disposable box for d
 - [ari](https://github.com/CyCoreSystems/ari) - Idiomatic Go client for ARI, with a NATS transport option for distributed setups.
 - [asterisk-java](https://github.com/asterisk-java/asterisk-java) - Mature Java library covering AMI, AGI and the FastAGI server.
 - [Panoramisk](https://github.com/gawel/panoramisk) - Python asyncio library for AMI and AGI.
-- [PAMI](https://github.com/marcelog/PAMI) - PHP client for the Asterisk Manager Interface, event driven.
-- [agi](https://github.com/zaf/agi) - Small Go package for writing AGI and FastAGI handlers.
+- [agi](https://github.com/CyCoreSystems/agi) - Go library for AGI and FastAGI handlers.
 - [asterisk-ami-node](https://github.com/ictinnovations/asterisk-ami-node) - Dependency-free typed AMI client for Node.js.
 
 ## Streaming call audio
