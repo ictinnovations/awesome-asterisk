@@ -111,6 +111,7 @@ Signalling at carrier volume is a different job from running a PBX, and mixing t
 - [Linphone](https://github.com/BelledonneCommunications/linphone-desktop) - SIP client across desktop and mobile with encrypted voice and video, and a library you can embed.
 - [baresip](https://github.com/baresip/baresip) - Modular SIP user agent, useful both as a scriptable endpoint and as a base for custom clients.
 - [Telephone](https://github.com/64characters/Telephone) - Native macOS SIP client, still actively developed, which is rarer on that platform than it should be.
+- [MicroSIP](https://www.microsip.org/) - Lightweight Windows softphone built on PJSIP, GPL-2.0 with source archives for every release. Quick to install, which makes it handy for repeated call testing.
 
 ## Learning
 
