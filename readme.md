@@ -69,6 +69,7 @@ Getting live call audio into your own process, which is the starting point for t
 - [Piper](https://github.com/OHF-Voice/piper1-gpl) - Fast local neural text to speech, light enough to run per channel.
 - [AVA](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk) - AI voice agent for Asterisk and FreePBX over AudioSocket, RTP or WebSocket, with a modular pipeline so you can swap the STT, LLM and TTS providers.
 - [asterisk-ai-voice-agent](https://github.com/ictinnovations/asterisk-ai-voice-agent) - Self-hosted voice agent for Asterisk over AudioSocket or chan_websocket, with barge-in handling.
+- [AI Phone Assistant](https://github.com/dante01yoon/ai-phone-assistant) - Personal call assistant on Asterisk 20 and Gemini Live. It screens forwarded calls, presses IVR keys over AMI, stays muted on hold, and bridges the owner in when a person answers. Developer preview, tested with a Twilio trunk.
 - [tvbench](https://github.com/ictinnovations/telephony-voice-agent-benchmark) - Measures what a caller actually hears from a voice agent: frame pacing, gaps and barge-in.
 
 ## SIP proxies and session border control
